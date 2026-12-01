@@ -1,4 +1,4 @@
-<h1 align="center">Jhonatan Gabriel</h1>
+<h1 align="center">Jhonatan Rabelo</h1>
 <p align="center"><b>Desenvolvedor Full Stack</b> · <i>Full Stack Developer</i></p>
 
 <p align="center">
